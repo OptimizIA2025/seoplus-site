@@ -1626,7 +1626,7 @@
       server: {
         flag: "🇫🇷",
         city: "Paris, Île-de-France",
-        ip: "148.230.115.190",
+        ip: "2.25.15.79",
         type: "IPv4",
         asn: "Hostinger International (AS47583)",
         tz: "Europe/Paris (UTC +02:00)",
@@ -2794,7 +2794,7 @@
     if (err && err.firewall === true) {
       if (title) title.textContent = tEN("This website blocks our analysis robot.", "Ce site bloque notre robot d'analyse.");
       if (msg) {
-        msg.textContent = tEN("The website exists, but its firewall or anti-bot protection refuses our robot, which is not a flaw. To get your audit, allow it in your firewall or CDN: user-agent SEOPlusBot/1.0, IP address 148.230.115.190. Once the robot is allowed, run the analysis again: it is immediate.", (err.error || "Ce site bloque les analyses automatiques. Autorisez notre robot (user-agent SEOPlusBot/1.0, adresse IP 148.230.115.190) dans votre pare-feu, puis relancez l'analyse."));
+        msg.textContent = tEN("The website exists, but its firewall or anti-bot protection refuses our robot, which is not a flaw. To get your audit, allow it in your firewall or CDN: user-agent SEOPlusBot/1.0, IP address 2.25.15.79. Once the robot is allowed, run the analysis again: it is immediate.", (err.error || "Ce site bloque les analyses automatiques. Autorisez notre robot (user-agent SEOPlusBot/1.0, adresse IP 2.25.15.79) dans votre pare-feu, puis relancez l'analyse."));
         var lnk = document.createElement("a");
         lnk.href = "methodology.html#allow-seoplusbot";
         lnk.className = "roast-partiel-link";
