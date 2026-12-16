@@ -1,1 +1,6 @@
 * @BnRomain
+
+# Fichiers mis à jour par Dependabot, sans propriétaire : ses pull requests
+# ne demandent aucune relecture et fusionnent seules une fois la CI passée.
+/Dockerfile
+/.github/workflows/

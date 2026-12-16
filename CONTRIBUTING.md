@@ -23,9 +23,11 @@ En participant, vous acceptez le [code de conduite](CODE_OF_CONDUCT.md).
 ## Dependabot et auto-merge
 
 Dependabot propose chaque semaine les montées de version de l'image nginx du
-`Dockerfile` et des GitHub Actions. Les mises à jour patch et mineures sont
-fusionnées automatiquement une fois la CI passée, ce qui déploie l'image mise
-à jour ; les majeures reçoivent un commentaire et attendent une relecture.
+`Dockerfile` et des GitHub Actions. Toutes les mises à jour, majeures
+comprises, sont fusionnées automatiquement une fois la CI passée, ce qui
+déploie l'image mise à jour ; une CI en échec laisse la pull request ouverte.
+Les fichiers que Dependabot met à jour n'ont pas de propriétaire dans
+`.github/CODEOWNERS` : ses pull requests ne demandent aucune relecture.
 
 Le smoke test de la CI (`scripts/verifier-image.sh`) est ce qui rend cet
 auto-merge sûr : une image nginx qui perdrait `gzip_static` ou un module ne
